@@ -6,7 +6,7 @@ SQL (PostgreSQL) ile yaptığım bir veri analizi projesi.
 Yağmurlu günlerde İstanbul trafiği daha yoğun mu?
 
 ## Veri
-- **Trafik:** İstanbul günlük trafik indeksi[ (`[traffic_index.csv])](https://data.ibb.gov.tr/dataset/b3fbb6ce-03a5-4777-8c6c-111c73775523/resource/ba47eacb-a4e1-441c-ae51-0e622d4a18e2/download/traffic_index.csv), 6 Ağustos 2015 – 18 Ekim 2024, 3332 gün. Indeks ne kadar yüksekse trafik o kadar yoğun.
+- **Trafik:** İstanbul günlük trafik indeksi ([`traffic_index.csv`](https://data.ibb.gov.tr/dataset/b3fbb6ce-03a5-4777-8c6c-111c73775523/resource/ba47eacb-a4e1-441c-ae51-0e622d4a18e2/download/traffic_index.csv)), İBB Açık Veri Portalı, 6 Ağustos 2015 – 18 Ekim 2024, 3332 gün. İndeks ne kadar yüksekse trafik o kadar yoğun.
 - **Hava durumu:** [Open-Meteo](https://open-meteo.com/) günlük hava verisi (İstanbul): ortalama sıcaklık, toplam yağış, en yüksek rüzgar hızı.
 
 ## Yöntem
